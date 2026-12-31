@@ -1,0 +1,23 @@
+gender = input("Enter the Gender: ")
+age = int(input("Enter the Age: "))
+days = int(input("Enter the number of days present: "))
+
+if gender == 'male':
+    if age >= 20 and age <= 35:
+        print(100 * days)
+    elif age >= 36 and age <= 45:
+        print(600 * days)
+    elif age > 45:
+        print(500 * days)
+    else:
+        print("Invalid Choice.")
+
+if gender == 'female':
+    if age >= 23 and age <= 35:
+        print(650 * days)
+    elif age >= 36 and age <= 45:
+        print(550 * days)
+    elif age > 45:
+        print(500 * days)
+    else:
+        print("Invalid Choice.")
