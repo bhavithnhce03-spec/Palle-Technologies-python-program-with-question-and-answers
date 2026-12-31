@@ -1,0 +1,10 @@
+dis = int(input("Enter the kilometers: "))
+
+if dis <= 10:
+    cost = dis * 11
+    print(cost)
+elif dis > 10 and dis <= 100:
+    cost = 10*11 + (dis-10)*10
+    print(cost)
+elif dis > 100:
+    print(10*11 + 90 * 10 + (dis - 100)*9)
